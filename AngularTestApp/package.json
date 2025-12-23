@@ -1,12 +1,13 @@
 {
   "name": "angular-test-app",
   "version": "0.0.0",
+  "description": "Angular Test App",
+  "author": "VMG",
+  "license": "MIT",
+  "main": "main.js",
   "scripts": {
-    "ng": "ng",
     "start": "ng serve",
-    "build": "ng build",
-    "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "electron": "ng build && electron ."
   },
   "prettier": {
     "printWidth": 100,
@@ -47,6 +48,7 @@
     "@angular/compiler-cli": "^20.3.0",
     "@angular/localize": "^20.3.0",
     "@types/jasmine": "~5.1.0",
+    "electron": "^39.2.7",
     "jasmine-core": "~5.9.0",
     "karma": "~6.4.0",
     "karma-chrome-launcher": "~3.2.0",
